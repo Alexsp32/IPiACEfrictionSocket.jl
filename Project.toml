@@ -1,6 +1,6 @@
 name = "IPiACEfrictionSocket"
 uuid = "79922321-8e75-4dcf-a6a8-a78b9c09d2d9"
-version = "1.0.0-DEV"
+version = "0.0.1"
 authors = ["Alexander Spears <39826690+Alexsp32@users.noreply.github.com> and contributors"]
 
 [deps]
